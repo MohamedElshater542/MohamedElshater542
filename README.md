@@ -38,8 +38,7 @@ Computer Science graduate (Nile University) and **full-stack / backend developer
 ## 🎯 Currently
 
 - Building backend projects with authentication, testing, and deployment
-- Looking for junior **backend / full-stack** opportunities (Node js , python)
-
+- Looking for junior **backend / full-stack** opportunities (Node js)
 ---
 
 <sub>Open to opportunities. Feel free to reach out by email.</sub>
