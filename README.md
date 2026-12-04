@@ -22,10 +22,9 @@ Computer Science graduate (Nile University) and **full-stack / backend developer
 | [**TaskFlow**](https://github.com/MohamedElshater542/taskflow-api) | Task management REST API | Java, Spring Boot |
 | [**Emotion Detection App**](https://github.com/MohamedElshater542/oaqjp-final-project-emb-ai) | Flask web app that detects emotions in text using Watson NLP | Python, Flask, REST API |
 | [**Book Review API**](https://github.com/MohamedElshater542/expressBookReviews) | REST API for book reviews with JWT authentication | Node.js, Express |
-| [**DevBlog**](https://github.com/MohamedElshater542/devblog-api) | Blogging API | Python, FastAPI |
 | [**Electric Transformer Fault Detection**](https://github.com/MohamedElshater542/Error_Detection_OF_Electric_Transfromer) | ML classifier that flags faulty transformers from sensor readings | Python, scikit-learn, Jupyter |
 | [**Paradise Nursery**](https://github.com/MohamedElshater542/paradise-nursery) | Shopping cart app | React, Redux |
-| [**Django Online Course App**](https://github.com/MohamedElshater542/tfjzl-final-cloud-app-with-database) | Course platform with enrollment and an exam/assessment feature | Python, Django, SQLite |
+| [**Hospital System**](https://github.com/MohamedElshater542/Hospital_System) | full hospital system | React , nodejs 
 
 ---
 
