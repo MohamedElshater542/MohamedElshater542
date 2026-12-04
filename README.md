@@ -24,7 +24,7 @@ Computer Science graduate (Nile University) and **full-stack / backend developer
 | [**Book Review API**](https://github.com/MohamedElshater542/expressBookReviews) | REST API for book reviews with JWT authentication | Node.js, Express |
 | [**Electric Transformer Fault Detection**](https://github.com/MohamedElshater542/Error_Detection_OF_Electric_Transfromer) | ML classifier that flags faulty transformers from sensor readings | Python, scikit-learn, Jupyter |
 | [**Paradise Nursery**](https://github.com/MohamedElshater542/paradise-nursery) | Shopping cart app | React, Redux |
-| [**Hospital System**](https://github.com/MohamedElshater542/Hospital_System) | full hospital system | React , nodejs 
+| [**Hospital System**](https://github.com/MohamedElshater542/Hospital_System-) | full hospital system | React , nodejs 
 
 ---
 
